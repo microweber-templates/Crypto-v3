@@ -1,0 +1,156 @@
+/* =============================================================================
+   Crypto template — identity CSS (ported from the legacy Big-based Crypto
+   template: assets/css/main.css + custom.css). Scoped under body.Crypto so it
+   only applies to this template and never leaks into the Base default.
+   Grid/spacing comes from Bootstrap 5 (mw-framework.css, linked before this).
+   ============================================================================= */
+
+body.Crypto {
+    color: var(--mw-body-color, #000);
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+    background: var(--mw-background-color, #fff);
+}
+
+body.Crypto img {
+    max-width: 100%;
+}
+
+body.Crypto a {
+    text-decoration: none;
+}
+
+/* ---- Spacing helpers the legacy skins use (mt-7 / mb-7 = 3rem) ---- */
+body.Crypto .mt-7, body.Crypto .my-7 { margin-top: 3rem; }
+body.Crypto .mb-7, body.Crypto .my-7 { margin-bottom: 3rem; }
+body.Crypto .pt-7, body.Crypto .py-7 { padding-top: 3rem; }
+body.Crypto .pb-7, body.Crypto .py-7 { padding-bottom: 3rem; }
+
+/* ---- Header / navigation (legacy menus/skin-1) ---- */
+body.Crypto .crypto-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--mw-header-background-color, #0b0f1a);
+    backdrop-filter: saturate(180%) blur(20px);
+}
+
+body.Crypto .crypto-header .mw-big-header-logo {
+    width: auto;
+}
+
+body.Crypto .crypto-header ul:not(.ul-deep) > li > a {
+    color: var(--mw-header-link-color, #fff);
+    display: inline-block;
+    line-height: 50px;
+    position: relative;
+    transition: .3s;
+}
+
+body.Crypto .crypto-header ul > li > a:hover {
+    opacity: .8;
+    color: var(--mw-header-link-hover-color, #f4a261);
+}
+
+body.Crypto .crypto-header .navbar-nav {
+    gap: 20px;
+}
+
+/* ---- Hero / header section (legacy header/skin-1) ---- */
+body.Crypto .crypto-hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+body.Crypto .crypto-hero .crypto-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.38);
+    z-index: 0;
+}
+
+body.Crypto .crypto-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+body.Crypto .crypto-hero .header-section-title {
+    font-size: var(--mw-heading-one, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #fff;
+}
+
+body.Crypto .crypto-hero .header-section-p {
+    font-size: 20px;
+    opacity: .92;
+    color: #fff;
+}
+
+/* ---- Features (legacy features/skin-2) ---- */
+body.Crypto .features-skin-2 .features-skin-2-icons {
+    font-size: 48px;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---- Icon sizing helpers ---- */
+body.Crypto i.icon-size-64px,
+body.Crypto .icon-size-64px [class^="mw-micon-"],
+body.Crypto .icon-size-64px [class*=" mw-micon-"] {
+    font-size: 64px;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---- Section rhythm ---- */
+body.Crypto section.section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* ---- Footer (legacy footers/skin-19) ---- */
+body.Crypto .crypto-footer {
+    background: var(--mw-footer-background-color, #0b0f1a);
+    color: var(--mw-footer-text-color, #fff);
+}
+
+body.Crypto .crypto-footer a {
+    color: var(--mw-footer-link-color, #f4a261);
+}
+
+body.Crypto .crypto-footer a:hover {
+    color: var(--mw-footer-hover-link-color, #fff);
+}
+
+body.Crypto .crypto-footer .footer-19-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding-left: 0;
+}
+
+body.Crypto .crypto-footer .footer-19-menu ul li a:first-child {
+    padding-left: 0;
+}
+
+/* ---- Back to top button ---- */
+body.Crypto #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 30;
+}
+
+body.Crypto #to-top i {
+    color: #fff;
+}
+
+@media (max-width: 991.98px) {
+    body.Crypto .crypto-hero .header-section-title {
+        font-size: 40px;
+    }
+}
