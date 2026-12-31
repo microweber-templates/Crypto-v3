@@ -48,9 +48,9 @@ description: Home
             <div class="container py-4">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h1 class="header-section-title mb-7">Describe your company</h1>
-                        <p class="header-section-p mb-7">Describe your company and services with few words and explain why you are the best choice.</p>
-                        <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Call to action"/>
+                        <h1 class="header-section-title mb-7">Buy, sell and trade crypto with confidence</h1>
+                        <p class="header-section-p mb-7">Trade Bitcoin, Ethereum and hundreds of other digital assets with low fees, deep liquidity and bank-grade security.</p>
+                        <module type="btn" button_style="btn-primary" button_size="btn-lg px-5" text="Start trading"/>
                     </div>
                 </div>
             </div>
@@ -60,28 +60,28 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h4>The Feature Title</h4>
+                        <h4>Everything you need to manage your digital assets</h4>
                     </div>
                 </div>
                 <div class="row text-center mt-7">
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Add-User"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Create your account in minutes, verify your identity and buy your first coins with a card or bank transfer.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Add-UserStar"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Trade spot markets with advanced charts, instant orders and real-time prices across every major trading pair.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
                     <div class="mx-auto col-md-6 col-lg-4 col-12 mb-5 text-center">
                         <i class="features-skin-2-icons mb-2 mw-micon-Administrator"></i>
                         <div class="text-center mt-6">
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Store your assets in a secure wallet with cold storage, two-factor authentication and full control of your keys.</p>
                         </div>
                         <module class="mt-md-4 mt-3" type="btn" button_style="btn-outline-primary" button_size="btn-md" text="Learn More"/>
                     </div>
@@ -93,10 +93,10 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-10 mx-auto">
-                        <h1>Share your story <br> with a video</h1>
+                        <h1>See how trading <br> works in minutes</h1>
                         <p>
-                            Authenticity is key. <br> Share your journey, your passion, and the real reason behind your venture. <br>
-                            People connect with genuine stories.
+                            Transparency builds trust. <br> Watch a quick walkthrough of how to fund your account, place an order and withdraw your assets. <br>
+                            No hidden fees, no surprises.
                         </p>
                         <module type="video" template="default" height="500"/>
                     </div>
@@ -117,10 +117,10 @@ description: Home
                         <div class="mb-4 icon-size-64px">
                             <i class="mw-micon-Anchor mb-4 icon-size-64px"></i>
                         </div>
-                        <h3>Your Story Should Evolve Over Time</h3>
-                        <p class="mb-3">Update your audience on new developments and how
+                        <h3>Security That Never Sleeps</h3>
+                        <p class="mb-3">Continuous monitoring, regular audits and insured cold storage
                             <br>
-                            you're overcoming challenges.
+                            keep your funds protected around the clock.
                         </p>
                     </div>
                 </div>
@@ -137,8 +137,8 @@ description: Home
             <div class="container">
                 <div class="row text-center">
                     <div class="col-12 col-lg-8 mx-auto">
-                        <h5>Pictures In The Sky</h5>
-                        <p>The $79 iWork '08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application. At first glance, Numbers is an elegant no-brainer for anyone migrating from Microsoft Excel.</p>
+                        <h5>Trusted By Traders Worldwide</h5>
+                        <p>Millions of investors rely on our platform to buy, sell and hold digital assets. From first-time buyers to professional traders, see why people choose us for fast execution, transparent pricing and dependable support.</p>
                         <br><br>
                     </div>
                 </div>
@@ -153,9 +153,9 @@ description: Home
             <div class="row text-md-start text-center">
                 <div class="col-lg-5 col text-md-start">
                     <div class="edit" field="crypto-footer-about" rel="global">
-                        <p class="fw-bold">Website Builder and CMS</p>
+                        <p class="fw-bold">Crypto Exchange and Wallet</p>
                         <br>
-                        <small>This is a website builder and content management system of new generation.</small>
+                        <small>Buy, sell, trade and store digital assets securely on one trusted platform.</small>
                     </div>
                     <module type="menu" class="footer-19-menu d-flex justify-content-lg-start justify-content-center ps-0 mt-3" template="simple" name="footer_menu"/>
                 </div>
